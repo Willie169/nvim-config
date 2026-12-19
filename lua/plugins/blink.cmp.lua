@@ -23,7 +23,7 @@ return {
 					name = "Dict",
 					min_keyword_length = 1,
 					opt = {
-						dictionary_directories = vim.fn.expand("~/.config/nvim/dictionary"),
+						dictionary_directories = { vim.fn.stdpath("config") .. "/dictionary" },
 					},
 				},
 			},
