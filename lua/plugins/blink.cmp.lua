@@ -3,7 +3,6 @@ return {
 	dependencies = { "saghen/blink.lib", "L3MON4D3/LuaSnip", "Kaiser-Yang/blink-cmp-dictionary" },
 	version = "1.*",
 	lazy = false,
-	build = "cargo build --release",
 	opts = {
 		keymap = { preset = "super-tab" },
 		completion = {
