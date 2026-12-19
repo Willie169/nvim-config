@@ -14,7 +14,7 @@ return {
 			preset = "luasnip",
 		},
 		sources = {
-			default = { "dictionary", "lsp", "path", "buffer", "snippets" },
+			default = { "lsp", "path", "buffer", "dictionary", "snippets" },
 			providers = {
 				dictionary = {
 					module = "blink-cmp-dictionary",
