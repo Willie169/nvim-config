@@ -16,14 +16,14 @@ return {
 			preset = "luasnip",
 		},
 		sources = {
-			default = { "dictionary", "lsp", "path", "snippets", "buffer" },
+			default = { "lsp", "path", "buffer", "dictionary", "snippets" },
 			providers = {
 				dictionary = {
 					module = "blink-cmp-dictionary",
 					name = "Dict",
 					min_keyword_length = 1,
 					opt = {
-						dictionary_directories = { vim.fn.expand("~/.config/nvim/dictionary") },
+						dictionary_directories = vim.fn.expand("~/.config/nvim/dictionary"),
 					},
 				},
 			},
