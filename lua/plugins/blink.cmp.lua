@@ -20,7 +20,7 @@ return {
 					module = "blink-cmp-dictionary",
 					name = "Dict",
 					min_keyword_length = 1,
-					opt = {
+					opts = {
 						dictionary_files = { vim.fn.expand("~/.config/nvim/dictionary/words.txt") },
 					},
 				},
