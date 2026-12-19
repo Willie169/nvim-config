@@ -22,9 +22,9 @@ return {
 					module = "blink-cmp-dictionary",
 					name = "Dict",
 					min_keyword_length = 1,
-					opt = {
-						dictionary_directories = vim.fn.expand("~/.config/nvim/dictionary"),
-					},
+					-- opt = {
+					-- 	dictionary_directories = vim.fn.expand("~/.config/nvim/dictionary"),
+					-- },
 				},
 			},
 		},

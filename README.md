@@ -62,6 +62,7 @@ Full installation installs
 - [black](https://github.com/psf/black)
 - [words.txt of english-words at ~/.config/nvim/dictionary/words.txt](https://github.com/dwyl/english-words)
 - Neovim configuration in this repo
+- Except on Termux, [WordNet](https://wordnet.princeton.edu)
 
 Debian derivatives on x86\_64 or AArch64 architecture with normal or root user are supported provided that the following executables are available:
 - `apt`
